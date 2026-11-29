@@ -24,6 +24,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-11-26 | Product & Startups | Signups prove your marketing works. Retention proves your product does. | [posts/2026/11/2026-11-26-retention-curve-flattens](posts/2026/11/2026-11-26-retention-curve-flattens) |
 | 2026-11-27 | Technology & Architecture | Deploying code and releasing a feature are two different decisions. | [posts/2026/11/2026-11-27-deploy-is-not-release](posts/2026/11/2026-11-27-deploy-is-not-release) |
 | 2026-11-28 | Project Management | Your project was green for six weeks. Then it was red. | [posts/2026/11/2026-11-28-status-trend-not-colour](posts/2026/11/2026-11-28-status-trend-not-colour) |
+| 2026-11-29 | Leadership | Don't say no to the client. Say what the yes costs. | [posts/2026/11/2026-11-29-price-the-yes](posts/2026/11/2026-11-29-price-the-yes) |
 
 ## Drafts
 

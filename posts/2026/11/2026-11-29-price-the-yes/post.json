@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "pillar": "Leadership",
+  "headline": "Don't say no to the client. Say what the yes costs.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Leadership · Clients",
+      "offset": 170,
+      "html": "<h1 style='font-size:110px'>Don’t say no to the client.</h1><h1 class='accent' style='font-size:110px;margin-top:28px'>Say what the yes costs.</h1><p style='margin-top:52px;max-width:820px'>A flat no ends the conversation. A silent yes ends your deadline. Priced options keep both alive.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 130,
+      "html": "<div class='kicker'>The late request</div><h2>Two easy answers. Both lose.</h2><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em'>THE FLAT NO</p><p style='color:#0E0E0E;margin-top:10px'>The client hears “you don’t care about my problem”.</p><p style='font-size:31px;margin-top:10px'>They escalate over your head, and now someone else negotiates for your team.</p><hr style='margin:34px 0'><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em'>THE SILENT YES</p><p style='color:#0E0E0E;margin-top:10px'>The team absorbs it with late evenings and cut corners.</p><p style='font-size:31px;margin-top:10px'>The date slips anyway, and the client learns that new scope is free.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 130,
+      "html": "<div class='kicker'>Every yes moves something</div><h2>Make the trade-off visible.</h2><p><b style='font-family:Space Grotesk'>Scope.</b> Something else comes out to make room.</p><hr style='margin:26px 0'><p><b style='font-family:Space Grotesk'>Time.</b> The date moves, by a number you have sized.</p><hr style='margin:26px 0'><p><b style='font-family:Space Grotesk'>Capacity.</b> People or budget are added, at a stated cost.</p><hr style='margin:26px 0'><p style='color:#0E0E0E'><b style='font-family:Space Grotesk' class='accent'>Quality</b> is not on the menu. It is the lever that gets pulled quietly when nobody names the others.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 100,
+      "html": "<h2 style='margin-bottom:40px'>You price the options. They choose.</h2><svg width='850' height='820' viewBox='0 0 850 820'><g font-family='Plex Mono'><rect x='225' y='0' width='400' height='100' fill='none' stroke='#0E0E0E' stroke-width='2'/><text x='425' y='44' font-size='24' font-weight='500' fill='#0E0E0E' text-anchor='middle'>NEW REQUEST</text><text x='425' y='78' font-size='20' fill='#6B6B6B' text-anchor='middle'>sized before you answer</text><g stroke='#6B6B6B' stroke-width='2' fill='none'><line x1='425' y1='100' x2='425' y2='150'/><line x1='135' y1='150' x2='715' y2='150'/><line x1='135' y1='150' x2='135' y2='200'/><line x1='425' y1='150' x2='425' y2='200'/><line x1='715' y1='150' x2='715' y2='200'/></g><g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='0' y='200' width='270' height='250'/><rect x='290' y='200' width='270' height='250'/><rect x='580' y='200' width='270' height='250'/></g><g font-size='30' font-weight='500' fill='#2F5FE8' text-anchor='middle'><text x='135' y='256'>A · SWAP</text><text x='425' y='256'>B · SHIFT</text><text x='715' y='256'>C · ADD</text></g><g font-size='21' fill='#0E0E0E' text-anchor='middle'><text x='135' y='318'>drop a feature</text><text x='135' y='350'>of equal size</text><text x='425' y='318'>keep scope,</text><text x='425' y='350'>move the date</text><text x='715' y='318'>keep both,</text><text x='715' y='350'>add capacity</text></g><g font-size='20' fill='#6B6B6B' text-anchor='middle'><text x='135' y='414'>cost: a feature</text><text x='425' y='414'>cost: N weeks</text><text x='715' y='414'>cost: budget</text></g><g stroke='#6B6B6B' stroke-width='2' fill='none'><line x1='135' y1='450' x2='135' y2='500'/><line x1='425' y1='450' x2='425' y2='500'/><line x1='715' y1='450' x2='715' y2='500'/><line x1='135' y1='500' x2='715' y2='500'/><line x1='425' y1='500' x2='425' y2='550'/></g><rect x='225' y='550' width='400' height='100' fill='#2F5FE8'/><text x='425' y='594' font-size='24' font-weight='500' fill='#F7F7F5' text-anchor='middle'>CLIENT DECIDES</text><text x='425' y='628' font-size='20' fill='#F7F7F5' text-anchor='middle'>in writing</text><line x1='0' y1='720' x2='850' y2='720' stroke='#D4D4D0' stroke-width='2'/><text x='0' y='766' font-size='20' fill='#6B6B6B'>THE DECISION IS THEIRS. THE NUMBERS ARE YOURS.</text></g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example · Illustrative",
+      "offset": 110,
+      "html": "<div class='kicker'>Two weeks before launch</div><h2 style='margin-bottom:30px'>“Can we also add single sign-on?”</h2><p style='font-size:31px;color:#0E0E0E'>“Yes, we can. Here is what each way costs.”</p><hr style='margin:28px 0'><p style='font-size:30px'><span class='mono accent' style='font-size:26px'>A</span>&nbsp; Swap it for bulk export. Launch stays on 14 March.</p><p style='font-size:30px;margin-top:18px'><span class='mono accent' style='font-size:26px'>B</span>&nbsp; Keep both. Launch moves to 28 March.</p><p style='font-size:30px;margin-top:18px'><span class='mono accent' style='font-size:26px'>C</span>&nbsp; Keep both and the date. Add a contractor for three weeks, at extra cost.</p><hr style='margin:28px 0'><p style='font-size:31px;color:#0E0E0E'>“Which matters most to you: the date, the scope or the budget?”</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 110,
+      "html": "<h2>Running the conversation</h2><div style='display:grid;grid-template-columns:90px 1fr;row-gap:30px;align-items:baseline'><span class='mono accent' style='font-size:28px'>01</span><p style='font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Ask why.</b> The goal behind the request is often smaller than the request.</p><span class='mono accent' style='font-size:28px'>02</span><p style='font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Don’t size it in the room.</b> “Give me until tomorrow to come back with options.”</p><span class='mono accent' style='font-size:28px'>03</span><p style='font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Offer two or three priced options.</b> Recommend one, and say why.</p><span class='mono accent' style='font-size:28px'>04</span><p style='font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Record the choice.</b> Update the plan and the change log the same day.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Avoid these",
+      "offset": 140,
+      "html": "<h2>Where it goes wrong</h2><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em'>“WE’LL TRY”</p><p style='font-size:34px;color:#0E0E0E'>It sounds like yes and is heard as a promise.</p><p style='font-size:30px;margin-top:6px'>Give a number or a date, never an intention.</p><hr style='margin:28px 0'><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em'>HIDDEN OVERTIME</p><p style='font-size:34px;color:#0E0E0E'>If the team pays, the client never sees the price.</p><p style='font-size:30px;margin-top:6px'>Then the next request arrives at the same price: free.</p><hr style='margin:28px 0'><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em'>“IT’S ONLY SMALL”</p><p style='font-size:34px;color:#0E0E0E'>Small requests skip the process and add up.</p><p style='font-size:30px;margin-top:6px'>Log them all. Price them in batches if you must.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>What did the last “small change” really cost your team?</h2><p style='margin-top:30px'>And did the client ever see that price?</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next change request.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
