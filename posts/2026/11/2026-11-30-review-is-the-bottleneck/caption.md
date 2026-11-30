@@ -38,5 +38,5 @@ Follow @techtaleswithabhi for delivery, architecture and AI, without the hype.
 ## Sources
 
 - Evergreen engineering-delivery practice; no statistics are cited.
-- "A system moves at the speed of its slowest step" summarises the theory of constraints introduced by Eliyahu M. Goldratt in *The Goal* (1984): https://www.tocinstitute.org/theory-of-constraints.html
+- "A system moves at the speed of its slowest step" summarises the theory of constraints introduced by Eliyahu M. Goldratt in his book *The Goal* (1984); cited as a general concept, no URL needed.
 - The three-month team timeline on slide 5 and the before/after queue sizes in the slide 4 diagram are illustrative, not measured data from a real team.
