@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "pillar": "AI in Engineering",
+  "headline": "AI made writing code cheap. Reviewing it didn't get cheaper.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "AI in Engineering · Delivery",
+      "offset": 170,
+      "html": "<h1 style='font-size:108px'>AI made writing code cheap.</h1><h1 class='accent' style='font-size:108px;margin-top:28px'>Reviewing it didn’t get cheaper.</h1><p style='margin-top:52px;max-width:820px'>If output goes up and review capacity stays flat, you haven’t sped up delivery. You’ve moved the queue.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 140,
+      "html": "<div class='kicker'>What changes with coding agents</div><h2>More code arrives. The same people read it.</h2><p>Pull requests get bigger and more frequent.</p><hr style='margin:30px 0'><p>The author understands less of their own diff, because they didn’t type most of it.</p><hr style='margin:30px 0'><p style='color:#0E0E0E'>So the reviewer is often the <span class='accent'>first person to read every line</span>, and they still have their own work to do.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 150,
+      "html": "<div class='kicker'>Theory of constraints</div><h2>A system moves at the speed of its slowest step.</h2><p>Speeding up any other step doesn’t ship more. It only grows the pile in front of the slow one.</p><hr style='margin:34px 0'><p style='color:#0E0E0E;font-size:36px'>For most teams adopting AI, the slow step is no longer writing code.</p><p style='color:#0E0E0E;font-size:36px;margin-top:16px'>It is <span class='accent'>understanding and approving it</span>.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 100,
+      "html": "<h2 style='margin-bottom:44px'>Speed up the wrong step, and the queue just moves.</h2><svg width='850' height='700' viewBox='0 0 850 700'><g font-family='Plex Mono'>\n<text x='0' y='24' font-size='22' font-weight='500' fill='#6B6B6B' letter-spacing='2'>BEFORE</text>\n<g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='0' y='44' width='230' height='110'/><rect x='310' y='44' width='230' height='110'/><rect x='620' y='44' width='230' height='110'/></g>\n<g font-size='26' font-weight='500' fill='#0E0E0E' text-anchor='middle'><text x='115' y='92'>WRITE</text><text x='425' y='92'>REVIEW</text><text x='735' y='92'>SHIP</text></g>\n<g font-size='20' fill='#6B6B6B' text-anchor='middle'><text x='115' y='128'>by a person</text><text x='425' y='128'>by a person</text><text x='735' y='128'>by pipeline</text></g>\n<g stroke='#6B6B6B' stroke-width='2'><line x1='236' y1='99' x2='300' y2='99'/><line x1='546' y1='99' x2='610' y2='99'/></g>\n<g fill='#6B6B6B'><polygon points='304,99 292,92 292,106'/><polygon points='614,99 602,92 602,106'/></g>\n<g fill='#D4D4D0'><rect x='310' y='176' width='28' height='28'/><rect x='348' y='176' width='28' height='28'/></g>\n<text x='392' y='197' font-size='20' fill='#6B6B6B'>short queue</text>\n<line x1='0' y1='250' x2='850' y2='250' stroke='#D4D4D0' stroke-width='2'/>\n<text x='0' y='300' font-size='22' font-weight='500' fill='#2F5FE8' letter-spacing='2'>WITH CODING AGENTS</text>\n<rect x='0' y='320' width='230' height='110' fill='#2F5FE8'/>\n<g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='310' y='320' width='230' height='110'/><rect x='620' y='320' width='230' height='110'/></g>\n<g font-size='26' font-weight='500' text-anchor='middle'><text x='115' y='368' fill='#F7F7F5'>WRITE</text><text x='425' y='368' fill='#0E0E0E'>REVIEW</text><text x='735' y='368' fill='#0E0E0E'>SHIP</text></g>\n<g font-size='20' text-anchor='middle'><text x='115' y='404' fill='#F7F7F5'>by agent: faster</text><text x='425' y='404' fill='#6B6B6B'>by a person</text><text x='735' y='404' fill='#6B6B6B'>by pipeline</text></g>\n<g stroke='#6B6B6B' stroke-width='2'><line x1='236' y1='375' x2='300' y2='375'/><line x1='546' y1='375' x2='610' y2='375'/></g>\n<g fill='#6B6B6B'><polygon points='304,375 292,368 292,382'/><polygon points='614,375 602,368 602,382'/></g>\n<g fill='none' stroke='#2F5FE8' stroke-width='2'><rect x='311' y='453' width='26' height='26'/><rect x='349' y='453' width='26' height='26'/><rect x='387' y='453' width='26' height='26'/><rect x='425' y='453' width='26' height='26'/><rect x='463' y='453' width='26' height='26'/><rect x='501' y='453' width='26' height='26'/><rect x='311' y='491' width='26' height='26'/><rect x='349' y='491' width='26' height='26'/><rect x='387' y='491' width='26' height='26'/><rect x='425' y='491' width='26' height='26'/><rect x='463' y='491' width='26' height='26'/><rect x='501' y='491' width='26' height='26'/></g>\n<text x='310' y='560' font-size='20' fill='#2F5FE8'>long queue: same reviewers</text>\n<line x1='0' y1='610' x2='850' y2='610' stroke='#D4D4D0' stroke-width='2'/>\n<text x='0' y='660' font-size='22' fill='#6B6B6B'>THE TEAM SHIPS AT THE SPEED OF ITS SLOWEST STEP.</text>\n</g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example · Illustrative",
+      "offset": 120,
+      "html": "<div class='kicker'>A team adopts coding agents</div><h2 style='margin-bottom:34px'>Busier than ever. Shipping about the same.</h2><div style='display:grid;grid-template-columns:150px 1fr;row-gap:28px;align-items:baseline'><span class='mono accent' style='font-size:26px'>MONTH 1</span><p style='font-size:31px'>PRs opened per week jumps. Everyone feels faster.</p><span class='mono accent' style='font-size:26px'>MONTH 2</span><p style='font-size:31px'>PRs wait days for review. Seniors spend afternoons reading diffs.</p><span class='mono accent' style='font-size:26px'>MONTH 3</span><p style='font-size:31px'>Reviews turn into skims. A bug ships that two people “approved”.</p></div><hr style='margin:34px 0'><p style='font-size:31px;color:#0E0E0E'>Writing got faster. Delivery didn’t, and quality got worse.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 100,
+      "html": "<h2 style='margin-bottom:34px'>Make each review cheaper</h2><div style='display:grid;grid-template-columns:80px 1fr;row-gap:24px;align-items:baseline'><span class='mono accent' style='font-size:28px'>01</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>The author owns the diff.</b> If you can’t explain a line, it isn’t ready for review.</p><span class='mono accent' style='font-size:28px'>02</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Keep PRs small.</b> Split agent output into changes a person can read in one sitting.</p><span class='mono accent' style='font-size:28px'>03</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Review tests first.</b> Check they describe the intent. Let CI check the rest.</p><span class='mono accent' style='font-size:28px'>04</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Tier by risk.</b> Auth, payments and migrations get two humans. Docs and config get one.</p><span class='mono accent' style='font-size:28px'>05</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Limit work in progress.</b> Finish reviewing before you start more agent tasks.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 140,
+      "html": "<div class='kicker'>Measure the queue, not the output</div><h2>Change what you track.</h2><div style='display:grid;grid-template-columns:1fr 1fr;column-gap:48px'><div><p class='mono' style='font-size:24px;color:#6B6B6B;letter-spacing:.06em;margin-bottom:18px'>STOP CELEBRATING</p><p style='font-size:31px'>Lines written</p><hr style='margin:20px 0'><p style='font-size:31px'>PRs opened</p><hr style='margin:20px 0'><p style='font-size:31px'>Tasks “done” by agents</p></div><div><p class='mono accent' style='font-size:24px;letter-spacing:.06em;margin-bottom:18px'>START WATCHING</p><p style='font-size:31px;color:#0E0E0E'>Time to first review</p><hr style='margin:20px 0'><p style='font-size:31px;color:#0E0E0E'>PRs waiting</p><hr style='margin:20px 0'><p style='font-size:31px;color:#0E0E0E'>Reverts and rework</p></div></div><hr style='margin:40px 0'><p style='font-size:34px;color:#0E0E0E'>If review is the constraint, protect it. Everything else can wait for it.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>Where is the queue on your team right now?</h2><p style='margin-top:30px'>Writing, review, or release. And did adopting AI move it?</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this before your next AI rollout.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
