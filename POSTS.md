@@ -26,6 +26,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-11-28 | Project Management | Your project was green for six weeks. Then it was red. | [posts/2026/11/2026-11-28-status-trend-not-colour](posts/2026/11/2026-11-28-status-trend-not-colour) |
 | 2026-11-29 | Leadership | Don't say no to the client. Say what the yes costs. | [posts/2026/11/2026-11-29-price-the-yes](posts/2026/11/2026-11-29-price-the-yes) |
 | 2026-11-30 | AI in Engineering | AI made writing code cheap. Reviewing it didn't get cheaper. | [posts/2026/11/2026-11-30-review-is-the-bottleneck](posts/2026/11/2026-11-30-review-is-the-bottleneck) |
+| 2026-12-10 | Technology & Architecture | Renaming a column is one line of SQL. Shipping it safely takes five releases. | [posts/2026/12/2026-12-10-expand-and-contract](posts/2026/12/2026-12-10-expand-and-contract) |
 
 ## Drafts
 

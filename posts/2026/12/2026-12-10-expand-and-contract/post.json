@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-10",
+  "pillar": "Technology & Architecture",
+  "headline": "Renaming a column is one line of SQL. Shipping it safely takes five releases.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Architecture · Databases",
+      "offset": 170,
+      "html": "<h1 style='font-size:108px'>Renaming a column is one line of SQL.</h1><h1 class='accent' style='font-size:108px;margin-top:28px'>Shipping it safely takes five releases.</h1><p style='margin-top:52px;max-width:820px'>During every deploy, old code and new code share one database. Your schema has to work for both.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 140,
+      "html": "<div class='kicker'>Why the one-line change breaks</div><h2>A deploy is not a moment. It’s a window.</h2><p>In a rolling deploy, old and new instances serve traffic side by side for minutes.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Migrate first:</b> old code queries a column that no longer exists.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Code first:</b> new code queries a column that doesn’t exist yet.</p><hr style='margin:30px 0'><p style='color:#0E0E0E'>And a rollback reverts the code, <span class='accent'>not the schema</span>.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 140,
+      "html": "<div class='kicker'>Parallel change · expand and contract</div><h2>Never break the old version while the new one arrives.</h2><div style='display:grid;grid-template-columns:200px 1fr;row-gap:30px;align-items:baseline;margin-top:10px'><span class='mono accent' style='font-size:28px'>EXPAND</span><p>Add the new version alongside the old one.</p><span class='mono accent' style='font-size:28px'>MIGRATE</span><p>Move every reader and writer across, one release at a time.</p><span class='mono accent' style='font-size:28px'>CONTRACT</span><p>Remove the old version once nothing uses it.</p></div><hr style='margin:36px 0'><p style='color:#0E0E0E;font-size:36px'>Each step is backward compatible, so each one can be rolled back on its own.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 100,
+      "html": "<div class='kicker' style='text-transform:none'>customer_name → full_name</div><h2 style='margin-bottom:44px'>One rename. Five safe releases.</h2><svg width='850' height='690' viewBox='0 0 850 690'><g font-family='Plex Mono'>\n<g font-size='22' font-weight='500' fill='#6B6B6B' letter-spacing='2'><text x='0' y='56'>EXPAND</text><text x='0' y='292'>MIGRATE</text><text x='0' y='528'>CONTRACT</text></g>\n<g stroke='#6B6B6B' stroke-width='2' fill='none'><polyline points='172,4 160,4 160,92 172,92'/><polyline points='172,122 160,122 160,446 172,446'/><polyline points='172,476 160,476 160,564 172,564'/></g>\n<g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='190' y='0' width='660' height='96'/><rect x='190' y='118' width='660' height='96'/><rect x='190' y='236' width='660' height='96'/><rect x='190' y='354' width='660' height='96'/></g>\n<rect x='190' y='472' width='660' height='96' fill='#2F5FE8'/>\n<g font-size='24' font-weight='500' fill='#2F5FE8'><text x='212' y='42'>R1</text><text x='212' y='160'>R2</text><text x='212' y='278'>R3</text><text x='212' y='396'>R4</text></g>\n<text x='212' y='514' font-size='24' font-weight='500' fill='#F7F7F5'>R5</text>\n<g font-size='26' font-weight='500' fill='#0E0E0E'><text x='280' y='42'>Add full_name, nullable</text><text x='280' y='160'>Write to both columns</text><text x='280' y='278'>Backfill existing rows</text><text x='280' y='396'>Read from full_name</text></g>\n<text x='280' y='514' font-size='26' font-weight='500' fill='#F7F7F5'>Stop writes, drop old column</text>\n<g font-size='20' fill='#6B6B6B'><text x='280' y='76'>old code doesn’t notice</text><text x='280' y='194'>reads still use customer_name</text><text x='280' y='312'>in batches, separate from schema</text><text x='280' y='430'>old column still kept in sync</text></g>\n<text x='280' y='548' font-size='20' fill='#F7F7F5'>only after every reader has moved</text>\n<line x1='0' y1='610' x2='850' y2='610' stroke='#D4D4D0' stroke-width='2'/>\n<text x='0' y='660' font-size='21' fill='#6B6B6B'>EVERY RELEASE WORKS WITH THE ONE BEFORE AND AFTER IT.</text>\n</g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example · Illustrative",
+      "offset": 120,
+      "html": "<div class='kicker'>The one-line rename</div><h2 style='margin-bottom:34px'>Eight minutes of failed checkouts.</h2><div style='display:grid;grid-template-columns:150px 1fr;row-gap:28px;align-items:baseline'><span class='mono accent' style='font-size:26px'>17:02</span><p style='font-size:31px'>Migration renames <span class='mono' style='font-size:27px'>amount</span> to <span class='mono' style='font-size:27px'>amount_cents</span>.</p><span class='mono accent' style='font-size:26px'>17:03</span><p style='font-size:31px'>Rolling deploy starts. Old pods still write <span class='mono' style='font-size:27px'>amount</span>. Their checkouts fail.</p><span class='mono accent' style='font-size:26px'>17:07</span><p style='font-size:31px'>Team rolls back the code. Now <em>every</em> pod is old code against the new column.</p><span class='mono accent' style='font-size:26px'>17:10</span><p style='font-size:31px'>Fixed by rolling forward, not back.</p></div><hr style='margin:34px 0'><p style='font-size:31px;color:#0E0E0E'>The SQL was correct. The release plan was missing.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 100,
+      "html": "<h2 style='margin-bottom:34px'>Five rules for migration review</h2><div style='display:grid;grid-template-columns:80px 1fr;row-gap:24px;align-items:baseline'><span class='mono accent' style='font-size:28px'>01</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Two versions, one schema.</b> Every migration must work with the code running now and the code being deployed.</p><span class='mono accent' style='font-size:28px'>02</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Only add in the expand step.</b> New columns are nullable or have a default.</p><span class='mono accent' style='font-size:28px'>03</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Backfill separately.</b> Move data in batches, not inside the schema change.</p><span class='mono accent' style='font-size:28px'>04</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Never drop what code still reads.</b> Check logs and queries before you contract.</p><span class='mono accent' style='font-size:28px'>05</span><p style='font-size:30px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Plan the contract step.</b> Give it a ticket and an owner, or it never happens.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 140,
+      "html": "<div class='kicker'>For the people planning the work</div><h2>One change. Several tickets.</h2><p>A rename that looks like a one-point story is really a short sequence of releases.</p><hr style='margin:30px 0'><p>Estimate the sequence, not the SQL. The migrate phase is usually the longest.</p><hr style='margin:30px 0'><p>“Done” means the old column is gone, not that the new one exists.</p><hr style='margin:30px 0'><p style='color:#0E0E0E;font-size:36px'>Skip the contract step and you end up with <span class='accent'>two columns and no clear owner</span>, which is worse than where you started.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>What’s the oldest “temporary” column in your schema?</h2><p style='margin-top:30px'>And does anyone still know which code reads it?</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this before your next schema change.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
