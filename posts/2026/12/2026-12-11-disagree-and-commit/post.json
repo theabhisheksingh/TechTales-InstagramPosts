@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "pillar": "Leadership",
+  "headline": "You don't need everyone to agree. You need everyone to commit.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Leadership · Decisions",
+      "offset": 170,
+      "html": "<h1 style='font-size:110px'>You don’t need everyone to agree.</h1><h1 class='accent' style='font-size:110px;margin-top:28px'>You need everyone to commit.</h1><p style='margin-top:52px;max-width:820px'>Waiting for consensus is slow. Faking it is worse. There is a third option.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 140,
+      "html": "<div class='kicker'>Two ways teams stall</div><h2>Most stuck decisions fail in one of two ways.</h2><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Waiting for consensus.</b> The meeting repeats every week. The decision goes to whoever has the most stamina.</p><hr style='margin:34px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Faking it.</b> Everyone nods in the room. Then the doubters deliver half-heartedly, and quietly prove themselves right.</p><hr style='margin:34px 0'><p style='color:#0E0E0E'>Both cost time. The second also <span class='accent'>costs trust</span>.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 140,
+      "html": "<div class='kicker'>Disagree and commit</div><h2>Agreement and commitment are two different things.</h2><div style='display:grid;grid-template-columns:210px 1fr;row-gap:30px;align-items:baseline;margin-top:10px'><span class='mono accent' style='font-size:28px'>BEFORE</span><p>Disagreement is the job. Say it plainly, with evidence.</p><span class='mono accent' style='font-size:28px'>THE CALL</span><p>One named owner decides, and explains why.</p><span class='mono accent' style='font-size:28px'>AFTER</span><p>Everyone executes as if it were their own idea.</p></div><hr style='margin:36px 0'><p style='color:#0E0E0E;font-size:36px'>You can still think it’s the wrong call. You just stop arguing and start helping it work.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 100,
+      "html": "<div class='kicker'>The decision has a line down the middle</div><h2 style='margin-bottom:44px'>Argue first. Then deliver.</h2><svg width='850' height='700' viewBox='0 0 850 700'><g font-family='Plex Mono'>\n<g font-size='22' font-weight='500' fill='#6B6B6B' letter-spacing='2'><text x='0' y='146'>DISAGREE</text><text x='0' y='476'>COMMIT</text></g>\n<g stroke='#6B6B6B' stroke-width='2' fill='none'><polyline points='172,4 160,4 160,276 172,276'/><polyline points='172,334 160,334 160,606 172,606'/></g>\n<g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='190' y='0' width='660' height='80'/><rect x='190' y='98' width='660' height='80'/><rect x='190' y='330' width='660' height='80'/><rect x='190' y='428' width='660' height='80'/><rect x='190' y='526' width='660' height='80'/></g>\n<rect x='190' y='196' width='660' height='80' fill='#2F5FE8'/>\n<line x1='160' y1='305' x2='850' y2='305' stroke='#2F5FE8' stroke-width='2' stroke-dasharray='8 8'/>\n<g font-size='24' font-weight='500' fill='#2F5FE8'><text x='212' y='35'>01</text><text x='212' y='133'>02</text><text x='212' y='365'>04</text><text x='212' y='463'>05</text><text x='212' y='561'>06</text></g>\n<text x='212' y='231' font-size='24' font-weight='500' fill='#F7F7F5'>03</text>\n<g font-size='26' font-weight='500' fill='#0E0E0E'><text x='270' y='35'>Name the decider and date</text><text x='270' y='133'>Debate, time-boxed</text><text x='270' y='365'>Log the dissent</text><text x='270' y='463'>Commit, visibly</text><text x='270' y='561'>Revisit only on a trigger</text></g>\n<text x='270' y='231' font-size='26' font-weight='500' fill='#F7F7F5'>Decide</text>\n<g font-size='20' fill='#6B6B6B'><text x='270' y='64'>one owner, one deadline</text><text x='270' y='162'>every option and objection heard</text><text x='270' y='394'>what the doubters expect to go wrong</text><text x='270' y='492'>no relitigating in the hallway</text><text x='270' y='590'>a metric or date agreed in advance</text></g>\n<text x='270' y='260' font-size='20' fill='#F7F7F5'>the owner makes the call and says why</text>\n<line x1='0' y1='644' x2='850' y2='644' stroke='#D4D4D0' stroke-width='2'/>\n<text x='0' y='694' font-size='21' fill='#6B6B6B'>NO RESOLUTION? ESCALATE EARLY, NOT BY EXHAUSTION.</text>\n</g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Real-world example",
+      "offset": 120,
+      "html": "<div class='kicker'>Amazon · 2016 shareholder letter</div><h2 style='margin-bottom:34px'>The boss committed to the team’s call.</h2><p>Bezos had doubts about an Amazon Studios original. The team disagreed and wanted to go ahead. His reply:</p><p style='font-size:40px;line-height:1.3;color:#0E0E0E;margin:34px 0;padding-left:30px;border-left:4px solid #2F5FE8'>“I disagree and commit and hope it becomes the most watched thing we’ve ever made.”</p><p>He said it was a real difference of opinion. He gave his view, then committed sincerely.</p><hr style='margin:30px 0'><p style='font-size:31px;color:#0E0E0E'>The same letter: most decisions should be made with about <span class='accent'>70% of the information</span> you wish you had.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 150,
+      "html": "<h2 style='margin-bottom:34px'>What to say in the room</h2><div style='display:grid;grid-template-columns:200px 1fr;row-gap:26px;align-items:baseline'><span class='mono accent' style='font-size:24px'>TO START</span><p style='font-size:31px'>“Who owns this call, and by when?”</p><span class='mono accent' style='font-size:24px'>IN DEBATE</span><p style='font-size:31px'>“What would have to be true for the other option to win?”</p><span class='mono accent' style='font-size:24px'>AT THE CALL</span><p style='font-size:31px'>“We’re going with B. Your concern about load is logged.”</p><span class='mono accent' style='font-size:24px'>TO CLOSE</span><p style='font-size:31px'>“We revisit if p95 latency passes 400 ms in the pilot.”</p><span class='mono accent' style='font-size:24px'>AS DISSENTER</span><p style='font-size:31px'>“I’d have chosen A. I’m in. Here’s how I’ll help B work.”</p></div><hr style='margin:30px 0'><p style='font-size:26px;color:#6B6B6B' class='mono'>Option names and numbers are illustrative.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 140,
+      "html": "<div class='kicker'>Where it goes wrong</div><h2>It only works if the disagreement was real.</h2><p>Commitment is earned by a fair hearing. Skip the debate and it becomes a gag order.</p><hr style='margin:30px 0'><p>It applies upward too. Leaders should commit to calls they argued against.</p><hr style='margin:30px 0'><p>Commit means visible effort, not silent compliance.</p><hr style='margin:30px 0'><p style='color:#0E0E0E;font-size:36px'>A team that can disagree openly <span class='accent'>and still move together</span> decides faster than one that has to agree.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>When did you last commit to a decision you argued against?</h2><p style='margin-top:30px'>How did it turn out, and would you argue the same way again?</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next stuck decision.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
