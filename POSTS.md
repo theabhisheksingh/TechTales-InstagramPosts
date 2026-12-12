@@ -28,6 +28,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-11-30 | AI in Engineering | AI made writing code cheap. Reviewing it didn't get cheaper. | [posts/2026/11/2026-11-30-review-is-the-bottleneck](posts/2026/11/2026-11-30-review-is-the-bottleneck) |
 | 2026-12-10 | Technology & Architecture | Renaming a column is one line of SQL. Shipping it safely takes five releases. | [posts/2026/12/2026-12-10-expand-and-contract](posts/2026/12/2026-12-10-expand-and-contract) |
 | 2026-12-11 | Leadership | You don't need everyone to agree. You need everyone to commit. | [posts/2026/12/2026-12-11-disagree-and-commit](posts/2026/12/2026-12-11-disagree-and-commit) |
+| 2026-12-12 | Product & Startups | Decide what would make you kill the feature before you ship it. | [posts/2026/12/2026-12-12-kill-criteria](posts/2026/12/2026-12-12-kill-criteria) |
 
 ## Drafts
 

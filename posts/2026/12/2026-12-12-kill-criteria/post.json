@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "pillar": "Product & Startups",
+  "headline": "Decide what would make you kill the feature before you ship it.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Product · Decisions",
+      "offset": 170,
+      "html": "<h1 style='font-size:96px'>Decide what would make you kill the feature</h1><h1 class='accent' style='font-size:96px;margin-top:28px'>before you ship it.</h1><p style='margin-top:52px;max-width:820px'>After launch, every feature finds a reason to stay.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 140,
+      "html": "<div class='kicker'>Why features linger</div><h2>After launch, nobody wants to be the one who says stop.</h2><p><b style='font-family:Space Grotesk;color:#0E0E0E'>The goal moves.</b> “Adoption is slow, but the users who found it love it.”</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Sunk cost talks.</b> “We spent a whole quarter on this.”</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Nobody owns the call.</b> So the default wins: keep it.</p><hr style='margin:30px 0'><p style='color:#0E0E0E'>And every feature you keep <span class='accent'>has a running cost</span>: support, tests, docs and attention.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 140,
+      "html": "<div class='kicker'>Kill criteria</div><h2>Write the exit condition while you are still objective.</h2><div style='display:grid;grid-template-columns:1fr 1fr;gap:34px 44px;margin-top:6px'><div style='border-top:3px solid #2F5FE8;padding-top:18px'><div class='mono accent' style='font-size:26px;margin-bottom:10px'>SIGNAL</div><p style='font-size:31px'>The one metric that shows it works.</p></div><div style='border-top:3px solid #2F5FE8;padding-top:18px'><div class='mono accent' style='font-size:26px;margin-bottom:10px'>KILL LINE</div><p style='font-size:31px'>The number that counts as failing.</p></div><div style='border-top:3px solid #2F5FE8;padding-top:18px'><div class='mono accent' style='font-size:26px;margin-bottom:10px'>DATE</div><p style='font-size:31px'>When you check. Not “when we have more data.”</p></div><div style='border-top:3px solid #2F5FE8;padding-top:18px'><div class='mono accent' style='font-size:26px;margin-bottom:10px'>OWNER</div><p style='font-size:31px'>The one person who makes the call.</p></div></div><hr style='margin:36px 0 28px'><p style='font-size:29px;color:#6B6B6B'>Annie Duke calls these kill criteria: benchmarks set in advance, with a commitment to walk away.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 100,
+      "html": "<div class='kicker'>One checkpoint, three outcomes</div><h2 style='margin-bottom:44px'>The outcomes are agreed before the data arrives.</h2><svg width='850' height='700' viewBox='0 0 850 700'><g font-family='Plex Mono'>\n<g stroke='#0E0E0E' stroke-width='2' fill='none'><rect x='0' y='0' width='850' height='84'/><rect x='0' y='116' width='850' height='84'/></g>\n<rect x='0' y='232' width='850' height='84' fill='#2F5FE8'/>\n<g stroke='#6B6B6B' stroke-width='2' fill='none'><line x1='425' y1='84' x2='425' y2='116'/><line x1='425' y1='200' x2='425' y2='232'/><line x1='425' y1='316' x2='425' y2='346'/><line x1='130' y1='346' x2='720' y2='346'/><line x1='130' y1='346' x2='130' y2='376'/><line x1='425' y1='346' x2='425' y2='376'/><line x1='720' y1='346' x2='720' y2='376'/></g>\n<g font-size='24' font-weight='500' fill='#2F5FE8'><text x='24' y='37'>01</text><text x='24' y='153'>02</text></g>\n<text x='24' y='269' font-size='24' font-weight='500' fill='#F7F7F5'>03</text>\n<g font-size='26' font-weight='500' fill='#0E0E0E'><text x='84' y='37'>Write the kill criteria</text><text x='84' y='153'>Ship and measure</text></g>\n<text x='84' y='269' font-size='26' font-weight='500' fill='#F7F7F5'>Checkpoint</text>\n<g font-size='20' fill='#6B6B6B'><text x='84' y='67'>before the first line of code</text><text x='84' y='183'>a fixed window, instrumented from day one</text></g>\n<text x='84' y='299' font-size='20' fill='#F7F7F5'>the owner reviews on the agreed date</text>\n<g stroke-width='2' fill='none'><rect x='0' y='376' width='260' height='176' stroke='#0E0E0E'/><rect x='295' y='376' width='260' height='176' stroke='#0E0E0E'/><rect x='590' y='376' width='260' height='176' stroke='#2F5FE8' stroke-width='3'/></g>\n<g font-size='18' font-weight='500' fill='#6B6B6B' letter-spacing='1'><text x='20' y='414'>ABOVE TARGET</text><text x='315' y='414'>IN BETWEEN</text></g>\n<text x='610' y='414' font-size='18' font-weight='500' fill='#2F5FE8' letter-spacing='1'>BELOW KILL LINE</text>\n<g font-size='30' font-weight='500' fill='#0E0E0E'><text x='20' y='470'>Scale</text><text x='315' y='470'>Iterate once</text><text x='610' y='470'>Remove</text></g>\n<g font-size='19' fill='#6B6B6B'><text x='20' y='512'>invest, promote</text><text x='315' y='512'>one change,</text><text x='315' y='536'>one new date</text><text x='610' y='512'>sunset it cleanly</text></g>\n<line x1='0' y1='600' x2='850' y2='600' stroke='#D4D4D0' stroke-width='2'/>\n<text x='0' y='650' font-size='21' fill='#6B6B6B'>“IN BETWEEN” GETS ONE RETRY, NOT A NEW HOME.</text>\n</g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 120,
+      "html": "<div class='kicker'>Illustrative · B2B SaaS</div><h2 style='margin-bottom:34px'>Saved filters, with the exit written in.</h2><div class='mono' style='display:grid;grid-template-columns:220px 1fr;row-gap:16px;font-size:26px;line-height:1.3;color:#0E0E0E;padding:28px 30px;border:2px solid #0E0E0E;background:#F7F7F5'><span style='color:#6B6B6B'>SIGNAL</span><span>weekly active accounts using it</span><span style='color:#6B6B6B'>TARGET</span><span>≥ 25% at week 6 → scale</span><span style='color:#2F5FE8'>KILL LINE</span><span style='color:#2F5FE8'>&lt; 8% at week 6 → remove</span><span style='color:#6B6B6B'>RETRY</span><span>one change, recheck week 10</span><span style='color:#6B6B6B'>OWNER</span><span>product manager</span></div><p style='margin-top:34px;font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Week 6:</b> 11%. In between. One change: show filters on the dashboard.</p><p style='margin-top:18px;font-size:31px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Week 10:</b> 13%. Still below target after the one retry. <span class='accent' style='white-space:nowrap'>Removed, as agreed.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 140,
+      "html": "<h2 style='margin-bottom:38px'>Make it part of the feature brief</h2><div style='display:grid;grid-template-columns:80px 1fr;row-gap:28px;align-items:baseline'><span class='mono accent' style='font-size:30px'>01</span><p style='font-size:32px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Instrument first.</b> If you can’t measure the signal on launch day, you can’t kill on schedule.</p><span class='mono accent' style='font-size:30px'>02</span><p style='font-size:32px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Agree the line with the sponsor.</b> The person most likely to defend it later.</p><span class='mono accent' style='font-size:30px'>03</span><p style='font-size:32px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Book the checkpoint now.</b> A calendar invite, not a ‘we’ll see’.</p><span class='mono accent' style='font-size:30px'>04</span><p style='font-size:32px'><b style='font-family:Space Grotesk;color:#0E0E0E'>Plan the removal.</b> Who tells customers, what data migrates, which code goes.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 140,
+      "html": "<div class='kicker'>What changes</div><h2>Kill criteria aren’t pessimism. They make bets safe.</h2><p>Teams take bolder bets when every bet can end cleanly.</p><hr style='margin:30px 0'><p>A political argument becomes a scheduled check.</p><hr style='margin:30px 0'><p>Removing a feature on schedule is the process working, not the team failing.</p><hr style='margin:30px 0'><p style='color:#0E0E0E;font-size:36px'>The best time to decide when to stop <span class='accent' style='white-space:nowrap'>is before you start.</span></p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>Which feature in your product would fail its kill criteria today?</h2><p style='margin-top:30px'>And who would have to make the call to remove it?</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next feature brief.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
