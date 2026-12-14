@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "pillar": "Project Management",
+  "headline": "The person who can stop your launch isn't on your status call.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Delivery · Stakeholders",
+      "offset": 170,
+      "html": "<h1 style='font-size:100px'>The person who can stop your launch</h1><h1 class='accent' style='font-size:100px;margin-top:28px'>isn’t on your status call.</h1><p style='margin-top:56px;max-width:820px'>Every sponsor signed off. Then security asked one question, two weeks before go-live.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 140,
+      "html": "<div class='kicker'>How late surprises happen</div><h2>Most stakeholder lists are built from the org chart.</h2><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Sponsors get invited.</b> They fund it, so they sit in the steering meeting.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Approvers get missed.</b> Security, legal, privacy, finance, operations.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>They don’t ask for updates.</b> They act when the work lands on their desk.</p><hr style='margin:30px 0'><p style='color:#0E0E0E'>Silence isn’t approval. <span class='accent'>It’s an approval you haven’t asked for yet.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 130,
+      "html": "<div class='kicker'>Map by power to stop</div><h2 style='margin-bottom:40px'>Ask who can say no, not who is senior.</h2><div style='display:grid;grid-template-columns:250px 1fr;font-size:29px;line-height:1.3'><span class='mono' style='font-size:23px;color:#6B6B6B;border-top:2px solid #D4D4D0;padding:22px 0'>DECIDES</span><span style='border-top:2px solid #D4D4D0;padding:20px 0;color:#0E0E0E'>Sponsor, product owner.<br><span style='color:#6B6B6B'>Sets scope and priority.</span></span><span class='mono accent' style='font-size:23px;border-top:3px solid #2F5FE8;padding:22px 0'>CAN BLOCK</span><span style='border-top:3px solid #2F5FE8;padding:20px 0;color:#0E0E0E'>Security, legal, privacy, change board.<br><span class='accent'>Can stop go-live, often unseen.</span></span><span class='mono' style='font-size:23px;color:#6B6B6B;border-top:2px solid #D4D4D0;padding:22px 0'>MUST RUN IT</span><span style='border-top:2px solid #D4D4D0;padding:20px 0;color:#0E0E0E'>Support, SRE, finance ops.<br><span style='color:#6B6B6B'>Inherits it the day after launch.</span></span><span class='mono' style='font-size:23px;color:#6B6B6B;border-top:2px solid #D4D4D0;border-bottom:2px solid #D4D4D0;padding:22px 0'>AFFECTED</span><span style='border-top:2px solid #D4D4D0;border-bottom:2px solid #D4D4D0;padding:20px 0;color:#0E0E0E'>Customers, sales, partner teams.<br><span style='color:#6B6B6B'>Feels the change first.</span></span></div><p style='margin-top:34px;font-size:30px'>The second row is the one most plans leave empty.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 110,
+      "html": "<div class='kicker'>Same question, different price</div><h2 style='margin-bottom:44px'>A constraint costs more every phase it stays hidden.</h2><svg width='850' height='600' viewBox='0 0 850 600'><g font-family='Plex Mono'>\n<g fill='#D4D4D0'><rect x='0' y='420' width='170' height='50'/><rect x='226' y='340' width='170' height='130'/><rect x='452' y='240' width='170' height='230'/></g>\n<rect x='678' y='120' width='170' height='350' fill='#2F5FE8'/>\n<line x1='0' y1='470' x2='850' y2='470' stroke='#0E0E0E' stroke-width='2'/>\n<g font-size='22' font-weight='500' fill='#0E0E0E'><text x='0' y='366'>a short</text><text x='0' y='394'>conversation</text><text x='226' y='286'>a design</text><text x='226' y='314'>change</text><text x='452' y='186'>rework and</text><text x='452' y='214'>re-testing</text></g>\n<g font-size='22' font-weight='500' fill='#2F5FE8'><text x='678' y='66'>a moved</text><text x='678' y='94'>launch date</text></g>\n<g font-size='20' fill='#6B6B6B'><text x='0' y='510'>DISCOVERY</text><text x='226' y='510'>DESIGN</text><text x='452' y='510'>BUILD</text><text x='678' y='510'>PRE-LAUNCH</text></g>\n<text x='0' y='572' font-size='19' fill='#6B6B6B'>ILLUSTRATIVE · RELATIVE EFFORT, NOT MEASURED DATA</text>\n</g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 120,
+      "html": "<div class='kicker'>Illustrative · Customer data export</div><h2 style='margin-bottom:34px'>Nobody said no to the project.</h2><div style='display:grid;grid-template-columns:170px 1fr;font-size:29px;line-height:1.35'><span class='mono' style='font-size:23px;color:#6B6B6B;border-top:2px solid #D4D4D0;padding:20px 0'>WEEK 1</span><span style='border-top:2px solid #D4D4D0;padding:18px 0;color:#0E0E0E'>Sponsor, product and engineering aligned.</span><span class='mono' style='font-size:23px;color:#6B6B6B;border-top:2px solid #D4D4D0;padding:20px 0'>WEEK 6</span><span style='border-top:2px solid #D4D4D0;padding:18px 0;color:#0E0E0E'>Build done. Demo approved.</span><span class='mono accent' style='font-size:23px;border-top:2px solid #D4D4D0;padding:20px 0'>WEEK 9</span><span style='border-top:2px solid #D4D4D0;padding:18px 0;color:#0E0E0E'>Privacy asks how long exports are kept.</span><span class='mono accent' style='font-size:23px;border-top:2px solid #D4D4D0;padding:20px 0'>WEEK 9</span><span style='border-top:2px solid #D4D4D0;padding:18px 0;color:#0E0E0E'>Security wants a review of the download links.</span><span class='mono accent' style='font-size:23px;border-top:2px solid #D4D4D0;border-bottom:2px solid #D4D4D0;padding:20px 0'>WEEK 9</span><span style='border-top:2px solid #D4D4D0;border-bottom:2px solid #D4D4D0;padding:18px 0;color:#0E0E0E'>Support has no runbook for failed exports.</span></div><p style='margin-top:34px;font-size:31px'>They said no to <span class='accent'>the version nobody had shown them.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 130,
+      "html": "<div class='kicker'>Five questions for your kickoff</div><h2 style='margin-bottom:36px'>Find the no before you build.</h2><div style='display:grid;grid-template-columns:80px 1fr;row-gap:24px;font-size:31px;line-height:1.3;color:#0E0E0E'><span class='mono accent' style='font-size:26px;padding-top:4px'>01</span><span>Who must sign before this goes live?</span><span class='mono accent' style='font-size:26px;padding-top:4px'>02</span><span>Who can switch it off once it’s live?</span><span class='mono accent' style='font-size:26px;padding-top:4px'>03</span><span>Whose data or process does it touch?</span><span class='mono accent' style='font-size:26px;padding-top:4px'>04</span><span>Who gets the call at 2 a.m. when it fails?</span><span class='mono accent' style='font-size:26px;padding-top:4px'>05</span><span>Who was surprised the last time we shipped something like this?</span></div><hr style='margin:38px 0 28px'><p style='font-size:30px'>Every name you get becomes <b style='font-family:Space Grotesk;color:#0E0E0E'>a review with a date and an owner</b> in the plan.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 140,
+      "html": "<div class='kicker'>What changes</div><h2>Make the approvals part of the plan.</h2><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Map who can block,</b> not just who funds.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Show the design, not the demo.</b> A constraint is cheap while it’s still a sketch.</p><hr style='margin:30px 0'><p><b style='font-family:Space Grotesk;color:#0E0E0E'>Put reviews on the critical path.</b> Approvals are tasks, with owners and dates.</p><hr style='margin:30px 0'><p style='color:#0E0E0E;font-size:36px'>The cheapest time to hear no is <span class='accent'>before anyone has built anything.</span></p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>Who was the stakeholder that surprised your last launch?</h2><p style='margin-top:30px'>Security, legal, finance, support? Tell me in the comments.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next kickoff.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}

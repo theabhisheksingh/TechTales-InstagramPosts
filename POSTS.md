@@ -30,6 +30,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-12-11 | Leadership | You don't need everyone to agree. You need everyone to commit. | [posts/2026/12/2026-12-11-disagree-and-commit](posts/2026/12/2026-12-11-disagree-and-commit) |
 | 2026-12-12 | Product & Startups | Decide what would make you kill the feature before you ship it. | [posts/2026/12/2026-12-12-kill-criteria](posts/2026/12/2026-12-12-kill-criteria) |
 | 2026-12-13 | AI in Engineering | Stop correcting the agent in chat. Correct it in the repo. | [posts/2026/12/2026-12-13-agent-instructions-in-repo](posts/2026/12/2026-12-13-agent-instructions-in-repo) |
+| 2026-12-14 | Project Management | The person who can stop your launch isn't on your status call. | [posts/2026/12/2026-12-14-hidden-veto-holders](posts/2026/12/2026-12-14-hidden-veto-holders) |
 
 ## Drafts
 
