@@ -33,6 +33,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-12-14 | Project Management | The person who can stop your launch isn't on your status call. | [posts/2026/12/2026-12-14-hidden-veto-holders](posts/2026/12/2026-12-14-hidden-veto-holders) |
 | 2026-12-15 | Technology & Architecture | Retrying three times looks safe in every service. Stacked, it's an outage. | [posts/2026/12/2026-12-15-retry-amplification](posts/2026/12/2026-12-15-retry-amplification) |
 | 2026-12-16 | Leadership | Your 1:1 isn't a status meeting. It's the one meeting that's theirs. | [posts/2026/12/2026-12-16-one-on-one-is-theirs](posts/2026/12/2026-12-16-one-on-one-is-theirs) |
+| 2026-12-17 | Product & Startups | Don't automate a process you've never run by hand. | [posts/2026/12/2026-12-17-manual-before-automation](posts/2026/12/2026-12-17-manual-before-automation) |
 
 ## Drafts
 
