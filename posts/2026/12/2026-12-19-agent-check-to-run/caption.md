@@ -10,23 +10,18 @@ Your agent says it's done. Make it prove it.
 
 A coding agent stops when the work looks done. Unless you give it something to run, that's the only signal it has.
 
-You delegate a fix. The agent edits three files and replies: "Fixed. All tests pass." Did it run them? Which ones? Against which change? The message doesn't say. Without a check to run, you become the test suite, and every mistake waits until you happen to notice it.
+"Fixed. All tests pass." Did it run them? Which ones? Without a check, you become the test suite.
 
-A check is anything that comes back pass or fail: a test that reproduces the bug, a build's exit code, linter and type checker output, a script that diffs output against a fixture, a screenshot next to the mockup. If the agent can run it and read the result, it can close the loop itself: change, check, read the failure, fix, check again. It fails on its own time, not yours, and you only see work that already passes, with the evidence attached.
-
-An illustrative example. Prompt A: "Fix the wrong dates in the invoice export." The agent adjusts the date format and replies "Fixed." Invoices raised just after midnight IST still show yesterday's date. Prompt B: "Write a test: an invoice raised at 00:30 IST on 1 March exports as 01-03. Confirm it fails, fix until it passes, run the full suite, show me the output." The test fails first, the agent finds the UTC conversion, fixes it, and the suite goes green. You review a diff and a log.
+A check is anything that comes back pass or fail: a test that reproduces the bug, a build, a linter, a screenshot next to the mockup. Give the agent one and it closes the loop itself: change, check, read the failure, fix, check again.
 
 Match the check to the task:
-- Bug fix: a failing test that reproduces it, first
-- Refactor: the existing suite and type check, unchanged
+- Bug fix: a failing test, first
+- Refactor: the existing suite, unchanged
 - UI change: a screenshot beside the mockup
-- Data migration: row counts and checksums on both sides
-- Infra change: the plan or dry-run output
+- Migration: row counts and checksums
+- Infra: the plan or dry-run output
+
 If you can't name the check, the task isn't ready to delegate.
-
-Ask for evidence, not claims: the command it ran and the output it got. Write the check before the change. Keep the test, type and lint commands in the repo, where the agent reads.
-
-Delegate the work. Keep the definition of done.
 
 What check does your agent have to pass before it says "done"?
 
