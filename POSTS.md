@@ -35,6 +35,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-12-16 | Leadership | Your 1:1 isn't a status meeting. It's the one meeting that's theirs. | [posts/2026/12/2026-12-16-one-on-one-is-theirs](posts/2026/12/2026-12-16-one-on-one-is-theirs) |
 | 2026-12-17 | Product & Startups | Don't automate a process you've never run by hand. | [posts/2026/12/2026-12-17-manual-before-automation](posts/2026/12/2026-12-17-manual-before-automation) |
 | 2026-12-18 | Project Management | Your project is late. Adding people will make it later. | [posts/2026/12/2026-12-18-brooks-law](posts/2026/12/2026-12-18-brooks-law) |
+| 2026-12-19 | AI in Engineering | Your agent says it's done. Make it prove it. | [posts/2026/12/2026-12-19-agent-check-to-run](posts/2026/12/2026-12-19-agent-check-to-run) |
 
 ## Drafts
 

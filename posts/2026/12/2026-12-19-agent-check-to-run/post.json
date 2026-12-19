@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "pillar": "AI in Engineering",
+  "headline": "Your agent says it's done. Make it prove it.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "AI in Engineering · Verification",
+      "offset": 190,
+      "html": "<h1>Your agent says it’s done.</h1><h1 class='accent' style='margin-top:24px'>Make it prove it.</h1><p style='margin-top:56px;max-width:820px'>A coding agent stops when the work <em>looks</em> done. Unless you give it something to run, that’s the only signal it has.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "Context",
+      "offset": 110,
+      "html": "<div class='kicker'>What “done” means to an agent</div><h2 style='margin-bottom:34px'>Looks done is not the same as done.</h2><p>You delegate a fix. The agent edits three files and replies: <b style='color:#0E0E0E'>“Fixed. All tests pass.”</b></p><hr style='margin:30px 0'><p>Did it run them? Which ones? Against which change? The message doesn’t say, and you can’t tell from the summary.</p><hr style='margin:30px 0'><p style='color:#0E0E0E'>Without a check to run, <span class='accent'>you become the test suite</span>, and every mistake waits until you happen to notice it.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 110,
+      "html": "<div class='kicker'>A check, defined</div><h2 style='margin-bottom:30px'>Anything that comes back pass or fail.</h2><p style='font-size:31px'>If the agent can run it and read the result, it can close the loop itself: change, check, read the failure, fix, check again.</p><hr style='margin:30px 0 22px'><div style='display:grid;grid-template-columns:250px 1fr;row-gap:20px;font-size:29px;line-height:1.3;color:#0E0E0E'><span class='mono accent' style='font-size:23px;letter-spacing:.06em;padding-top:5px'>TEST</span><span>A test that reproduces the bug</span><span class='mono accent' style='font-size:23px;letter-spacing:.06em;padding-top:5px'>BUILD</span><span>The build’s exit code</span><span class='mono accent' style='font-size:23px;letter-spacing:.06em;padding-top:5px'>LINT · TYPES</span><span>Linter and type checker output</span><span class='mono accent' style='font-size:23px;letter-spacing:.06em;padding-top:5px'>DIFF</span><span>A script comparing output to a fixture</span><span class='mono accent' style='font-size:23px;letter-spacing:.06em;padding-top:5px'>SCREENSHOT</span><span>The rendered page next to the mockup</span></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "How it works",
+      "offset": 110,
+      "html": "<div class='kicker'>The verification loop</div><h2 style='margin-bottom:40px'>The agent fails on its own time, not yours.</h2><svg width='850' height='420' viewBox='0 80 850 420' style='margin-top:10px'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#6B6B6B'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#2F5FE8'/></marker></defs><g font-family='Plex Mono' font-weight='500' text-anchor='middle'><rect x='2' y='100' width='176' height='100' fill='#F7F7F5' stroke='#0E0E0E' stroke-width='2'/><text x='90' y='145' font-size='22' fill='#0E0E0E'>EDIT</text><text x='90' y='175' font-size='18' fill='#6B6B6B'>the code</text><line x1='180' y1='150' x2='226' y2='150' stroke='#6B6B6B' stroke-width='2' marker-end='url(#a)'/><rect x='230' y='100' width='200' height='100' fill='#F7F7F5' stroke='#0E0E0E' stroke-width='2'/><text x='330' y='145' font-size='22' fill='#0E0E0E'>RUN CHECK</text><text x='330' y='175' font-size='18' fill='#6B6B6B'>pass or fail</text><line x1='432' y1='150' x2='476' y2='150' stroke='#6B6B6B' stroke-width='2' marker-end='url(#a)'/><polygon points='540,90 600,150 540,210 480,150' fill='#F7F7F5' stroke='#0E0E0E' stroke-width='2'/><text x='540' y='158' font-size='22' fill='#0E0E0E'>PASS?</text><line x1='602' y1='150' x2='656' y2='150' stroke='#2F5FE8' stroke-width='2' marker-end='url(#b)'/><text x='629' y='136' font-size='16' fill='#2F5FE8'>YES</text><rect x='660' y='100' width='188' height='100' fill='#F7F7F5' stroke='#2F5FE8' stroke-width='3'/><text x='754' y='145' font-size='22' fill='#2F5FE8'>EVIDENCE</text><text x='754' y='175' font-size='16' fill='#6B6B6B'>command + output</text><polyline points='540,212 540,300 90,300 90,206' fill='none' stroke='#6B6B6B' stroke-width='2' marker-end='url(#a)'/><text x='558' y='262' font-size='16' fill='#6B6B6B' text-anchor='start'>NO</text><text x='315' y='340' font-size='19' fill='#0E0E0E'>reads the failure, fixes, runs again</text><line x1='754' y1='202' x2='754' y2='396' stroke='#2F5FE8' stroke-width='2' stroke-dasharray='6 6' marker-end='url(#b)'/><rect x='640' y='400' width='208' height='90' fill='#0E0E0E'/><text x='744' y='440' font-size='22' fill='#F7F7F5'>YOU REVIEW</text><text x='744' y='470' font-size='16' fill='#D4D4D0'>with proof in hand</text><text x='2' y='445' font-size='19' fill='#6B6B6B' text-anchor='start'>Not one lap of this loop</text><text x='2' y='475' font-size='19' fill='#6B6B6B' text-anchor='start'>needs you.</text></g></svg><p style='margin-top:30px;font-size:31px;color:#0E0E0E'>Your attention moves from catching mistakes to <span class='accent'>judging work that already passes.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 110,
+      "html": "<div class='kicker'>Illustrative · Invoice date bug</div><h2 style='margin-bottom:30px'>Same bug. Two prompts.</h2><p class='mono' style='font-size:22px;color:#6B6B6B;letter-spacing:.06em'>PROMPT A</p><p style='font-size:30px;color:#0E0E0E;margin-top:8px'>“Fix the wrong dates in the invoice export.”</p><p style='font-size:28px;margin-top:12px'>Agent adjusts the date format. Replies “Fixed.” Invoices raised just after midnight IST still show yesterday’s date.</p><hr style='margin:28px 0'><p class='mono accent' style='font-size:22px;letter-spacing:.06em'>PROMPT B</p><p style='font-size:30px;color:#0E0E0E;margin-top:8px'>“Write a test: an invoice raised at 00:30 IST on 1 March exports as 01-03. Confirm it fails, fix until it passes, run the full suite, show me the output.”</p><p style='font-size:28px;margin-top:12px'>Test fails first. Agent finds the UTC conversion, fixes it, suite goes green. <span class='accent'>You review a diff and a log.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 110,
+      "html": "<div class='kicker'>Match the check to the task</div><h2 style='margin-bottom:34px'>Decide the check before you delegate.</h2><div style='display:grid;grid-template-columns:270px 1fr;font-size:29px;line-height:1.3;color:#0E0E0E'><span class='mono' style='font-size:21px;color:#6B6B6B;border-bottom:2px solid #D4D4D0;padding-bottom:12px'>TASK</span><span class='mono' style='font-size:21px;color:#6B6B6B;border-bottom:2px solid #D4D4D0;padding-bottom:12px'>GIVE IT</span><span style='padding:18px 0 0'><b style='font-family:Space Grotesk'>Bug fix</b></span><span style='padding:18px 0 0'>A failing test that reproduces it, first</span><span style='padding:18px 0 0'><b style='font-family:Space Grotesk'>Refactor</b></span><span style='padding:18px 0 0'>Existing suite and type check, unchanged</span><span style='padding:18px 0 0'><b style='font-family:Space Grotesk'>UI change</b></span><span style='padding:18px 0 0'>A screenshot beside the mockup</span><span style='padding:18px 0 0'><b style='font-family:Space Grotesk'>Data migration</b></span><span style='padding:18px 0 0'>Row counts and checksums, both sides</span><span style='padding:18px 0 0'><b style='font-family:Space Grotesk'>Infra change</b></span><span style='padding:18px 0 0'>The plan or dry-run output</span></div><hr style='margin:36px 0 24px'><p style='font-size:30px'>If you can’t name the check, <span class='accent'>the task isn’t ready to delegate.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Takeaways",
+      "offset": 150,
+      "html": "<div class='kicker'>Before you hand work to an agent</div><h2>No check, no “done”.</h2><p><b style=\"font-family:Space Grotesk;color:#0E0E0E\">Ask for evidence, not claims.</b> The command it ran and the output it got.</p><hr style='margin:30px 0'><p><b style=\"font-family:Space Grotesk;color:#0E0E0E\">Write the check before the change.</b> A test that fails first proves it tests the bug.</p><hr style='margin:30px 0'><p><b style=\"font-family:Space Grotesk;color:#0E0E0E\">Keep the commands in the repo.</b> How to run tests, types and lint, written where the agent reads.</p><hr style='margin:30px 0'><p style='color:#0E0E0E;font-size:36px'>Delegate the work. <span class='accent'>Keep the definition of done.</span></p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 190,
+      "html": "<h2 style='font-size:76px'>What check does your agent have to pass before it says “done”?</h2><p style='margin-top:30px'>Tests, screenshots, something custom? Tell me in the comments.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next delegated task.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
