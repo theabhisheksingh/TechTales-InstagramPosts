@@ -36,9 +36,9 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-12-17 | Product & Startups | Don't automate a process you've never run by hand. | [posts/2026/12/2026-12-17-manual-before-automation](posts/2026/12/2026-12-17-manual-before-automation) |
 | 2026-12-18 | Project Management | Your project is late. Adding people will make it later. | [posts/2026/12/2026-12-18-brooks-law](posts/2026/12/2026-12-18-brooks-law) |
 | 2026-12-19 | AI in Engineering | Your agent says it's done. Make it prove it. | [posts/2026/12/2026-12-19-agent-check-to-run](posts/2026/12/2026-12-19-agent-check-to-run) |
+| 2026-12-21 | Delivery Leadership | Your estimate isn't a date. It's a probability. | [posts/2026/12/2026-12-21-estimates-are-probabilities](posts/2026/12/2026-12-21-estimates-are-probabilities) |
 
 ## Drafts
 
 | Pillar | Headline | Folder |
 |---|---|---|
-| Project Management | Your estimate isn't a date. It's a probability. | [drafts/estimates-are-probabilities](drafts/estimates-are-probabilities) |

@@ -12,7 +12,7 @@ Headlines are working titles. The daily run sets Status to `Scheduled` (carousel
 | Date | Day | Type | Pillar | Headline | Angle | Status |
 |---|---|---|---|---|---|---|
 | 2026-12-20 | Sun | Off | | | | |
-| 2026-12-21 | Mon | Carousel | Delivery Leadership | Your estimate isn't a date. It's a probability. | Use the finished draft in drafts/estimates-are-probabilities | Planned |
+| 2026-12-21 | Mon | Carousel | Delivery Leadership | Your estimate isn't a date. It's a probability. | Use the finished draft in drafts/estimates-are-probabilities | Scheduled |
 | 2026-12-22 | Tue | Reel | Delivery Leadership | The three questions I ask before I give any date. | What do we know, what don't we know yet, what would change the date | Planned |
 | 2026-12-23 | Wed | Carousel | AI in Delivery | Give the agent less context, not more. | Context as a budget: the files, the task and the done-check for each run | Planned |
 | 2026-12-24 | Thu | Reel | AI in Delivery | How I check AI-written work in two minutes. | Ask for evidence, not claims: the command it ran and its output | Planned |

@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-10",
-  "pillar": "Project Management",
+  "date": "2026-12-21",
+  "pillar": "Delivery Leadership",
   "headline": "Your estimate isn't a date. It's a probability.",
   "slides": [
     {
@@ -26,7 +26,7 @@
       "theme": "dark",
       "tag": "How it works",
       "offset": 110,
-      "html": "<h2>The Cone of Uncertainty</h2><svg width='860' height='520' viewBox='0 0 860 520'><polygon points='70,40 220,130 370,167 520,191 670,208 820,220 670,232 520,249 370,273 220,310 70,400' fill='#2F5FE8' opacity='.2'/><polyline points='70,40 220,130 370,167 520,191 670,208 820,220' fill='none' stroke='#7C9BF2' stroke-width='3'/><polyline points='70,400 220,310 370,273 520,249 670,232 820,220' fill='none' stroke='#7C9BF2' stroke-width='3'/><line x1='40' y1='220' x2='840' y2='220' stroke='#4A4A50' stroke-width='1.5' stroke-dasharray='5 7'/><g font-family='Plex Mono' font-size='22' fill='#EDEDEA'><text x='70' y='26' text-anchor='middle'>4×</text><text x='70' y='432' text-anchor='middle'>0.25×</text><text x='220' y='116' text-anchor='middle'>2×</text><text x='220' y='342' text-anchor='middle'>0.5×</text><text x='836' y='212'>1×</text></g><g font-family='Plex Mono' font-size='18' fill='#8A8A86' text-anchor='middle'><text x='70' y='480'>idea</text><text x='220' y='480'>scoped</text><text x='370' y='480'>reqs</text><text x='520' y='480'>UI</text><text x='670' y='480'>design</text><text x='820' y='480'>built</text></g></svg><p style='margin-top:18px'>At the idea stage, the real effort can be 4× higher or 4× lower than the estimate. It narrows only as decisions get made — not with time alone.</p>",
+      "html": "<h2>The Cone of Uncertainty</h2><svg width='860' height='520' viewBox='0 0 860 520'><polygon points='70,40 220,130 370,167 520,191 670,208 820,220 670,232 520,249 370,273 220,310 70,400' fill='#2F5FE8' opacity='.2'/><polyline points='70,40 220,130 370,167 520,191 670,208 820,220' fill='none' stroke='#7C9BF2' stroke-width='3'/><polyline points='70,400 220,310 370,273 520,249 670,232 820,220' fill='none' stroke='#7C9BF2' stroke-width='3'/><line x1='40' y1='220' x2='840' y2='220' stroke='#4A4A50' stroke-width='1.5' stroke-dasharray='5 7'/><g font-family='Plex Mono' font-size='22' fill='#EDEDEA'><text x='70' y='26' text-anchor='middle'>4×</text><text x='70' y='432' text-anchor='middle'>0.25×</text><text x='234' y='102'>2×</text><text x='234' y='352'>0.5×</text><text x='836' y='212'>1×</text></g><g font-family='Plex Mono' font-size='18' fill='#8A8A86' text-anchor='middle'><text x='70' y='480'>idea</text><text x='220' y='480'>scoped</text><text x='370' y='480'>reqs</text><text x='520' y='480'>UI</text><text x='670' y='480'>design</text><text x='820' y='480'>built</text></g></svg><p style='margin-top:18px'>At the idea stage, the real effort can be 4× higher or 4× lower than the estimate. It narrows only as decisions get made — not with time alone.</p>",
       "footnote": "Boehm / McConnell"
     },
     {
