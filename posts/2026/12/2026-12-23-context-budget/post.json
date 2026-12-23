@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-23",
+  "pillar": "AI in Delivery",
+  "headline": "Give the agent less context, not more.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "AI in Delivery · Context",
+      "offset": 200,
+      "html": "<h1>Give the agent<br>less context.</h1><h1 class='accent' style='margin-top:24px'>Not more.</h1><p style='margin-top:60px;max-width:800px'>You attach the whole repo “just in case”. The agent gets slower, vaguer and edits the wrong file.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "The situation",
+      "offset": 150,
+      "html": "<div class='kicker'>Illustrative · a familiar run</div><h2>One bug.<br>Forty files attached.</h2><p>The export shows the wrong dates. To be safe, you paste the full repo, a long Slack thread and last sprint’s spec.</p><hr><p style='font-size:40px;line-height:1.35;color:#0E0E0E'>The agent reads all of it — and fixes a module nobody asked it to touch.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 140,
+      "html": "<div class='kicker'>Context is a budget</div><h2>Every extra token competes for attention.</h2><p>Anthropic’s engineering team describes context as <em>“a finite resource with diminishing marginal returns.”</em></p><hr><p>Research on long inputs found models do best when the relevant part sits at the start or end — and <strong style='font-family:Space Grotesk;color:#0E0E0E'>worse when it’s buried in the middle.</strong></p>",
+      "footnote": "Anthropic 2025 · Liu et al., TACL 2024"
+    },
+    {
+      "theme": "dark",
+      "tag": "How it works",
+      "offset": 120,
+      "html": "<h2 style='margin-bottom:30px'>Three things per run. Everything else is a pointer.</h2><svg width='850' height='560' viewBox='0 0 850 560'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#7C9BF2'/></marker></defs><g font-family='Plex Mono'><rect x='0' y='10' width='250' height='120' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='125' y='60' text-anchor='middle' font-size='26' fill='#7C9BF2'>FILES</text><text x='125' y='98' text-anchor='middle' font-size='19' fill='#8A8A86'>only what it edits</text><rect x='0' y='170' width='250' height='120' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='125' y='220' text-anchor='middle' font-size='26' fill='#7C9BF2'>TASK</text><text x='125' y='258' text-anchor='middle' font-size='19' fill='#8A8A86'>one outcome</text><rect x='0' y='330' width='250' height='120' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='125' y='380' text-anchor='middle' font-size='26' fill='#7C9BF2'>DONE-CHECK</text><text x='125' y='418' text-anchor='middle' font-size='19' fill='#8A8A86'>one command</text><path d='M250,70 C330,70 340,230 420,230' fill='none' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><line x1='250' y1='230' x2='420' y2='230' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><path d='M250,390 C330,390 340,230 420,230' fill='none' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><rect x='430' y='160' width='190' height='140' fill='#2F5FE8'/><text x='525' y='240' text-anchor='middle' font-size='28' fill='#EDEDEA'>AGENT</text><line x1='620' y1='230' x2='710' y2='230' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><text x='780' y='222' text-anchor='middle' font-size='22' fill='#EDEDEA'>small</text><text x='780' y='252' text-anchor='middle' font-size='22' fill='#EDEDEA'>diff</text><rect x='430' y='400' width='420' height='120' fill='none' stroke='#8A8A86' stroke-width='2' stroke-dasharray='8 8'/><text x='640' y='450' text-anchor='middle' font-size='22' fill='#8A8A86'>docs, specs, history</text><text x='640' y='486' text-anchor='middle' font-size='19' fill='#8A8A86'>a path it can open if needed</text><line x1='525' y1='400' x2='525' y2='306' stroke='#8A8A86' stroke-width='2' stroke-dasharray='5 6'/></g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 120,
+      "html": "<div class='kicker'>Illustrative · invoice date bug</div><h2 style='margin-bottom:34px'>Same bug. A budgeted brief.</h2><div class='mono' style='display:grid;grid-template-columns:130px 1fr;row-gap:20px;font-size:28px;line-height:1.5;color:#0E0E0E;border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;padding:28px 0'><span class='accent' style=''>FILES</span><span style=''>export/csv.py<br>tests/test_csv.py</span><span class='accent' style=''>TASK</span><span style=''>dates use the<br>invoice’s time zone</span><span class='accent' style=''>DONE</span><span style=''>pytest tests/test_csv.py<br>passes</span><span class='' style='color:#6B6B6B'>MORE</span><span style='color:#6B6B6B'>docs/timezones.md<br>(open only if needed)</span></div><p style='margin-top:34px;color:#6B6B6B'>A short brief instead of forty files.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 130,
+      "html": "<h2>Before each run, ask of every item:</h2><div style='display:grid;grid-template-columns:90px 1fr;row-gap:46px;margin-top:16px'><span class='mono accent' style='font-size:30px'>01</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Would it fail without this?</strong> Keep it.</p><span class='mono accent' style='font-size:30px'>02</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Could it look this up?</strong> Give the path, not the paste.</p><span class='mono accent' style='font-size:30px'>03</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Is it left over from the last task?</strong> Start a fresh session.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Key takeaways",
+      "offset": 160,
+      "html": "<h2>Remember this</h2><p style='font-size:40px;line-height:1.4'>More context is not more help. It is more to get lost in.</p><hr><p style='font-size:40px;line-height:1.4'>Budget each run: <span class='accent'>files, task, done-check.</span></p><hr><p style='font-size:40px;line-height:1.4'>Point to the rest. Let the agent fetch it when it needs it.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 200,
+      "html": "<h2 style='font-size:78px'>Do you hand your agent the whole repo, or a short brief?</h2><p style='margin-top:30px'>Tell me in the comments.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next agent run.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
