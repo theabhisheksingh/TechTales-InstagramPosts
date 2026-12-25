@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "pillar": "Delivery Leadership",
+  "headline": "Done includes the boring parts.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Delivery · Definition of done",
+      "offset": 220,
+      "html": "<h1>Done includes<br><span class='accent'>the boring<br>parts.</span></h1><p style='margin-top:64px;max-width:780px'>The feature shipped. Then something broke, and nobody knew how to undo it.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "The situation",
+      "offset": 160,
+      "html": "<div class='kicker'>Illustrative · a familiar Monday</div><h2>Friday: “It’s done.”<br>Monday: “Who owns this?”</h2><p>Error rates climb. No alert fired. No runbook. Nobody is sure the change can be rolled back.</p><hr><p style='font-size:40px;line-height:1.35;color:#0E0E0E'>The code was finished. The work wasn’t.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 170,
+      "html": "<h2>Two kinds of done.</h2><div style='display:grid;grid-template-columns:1fr 1fr;column-gap:50px;margin-top:40px'><div><div class='kicker'>It works</div><p style='font-size:46px;line-height:1.4'>Merged. Tested. Demoed.</p></div><div><div class='kicker accent'>It can be run</div><p style='font-size:46px;line-height:1.4;color:#0E0E0E'>Watched, explained, reversible.</p></div></div><hr><p style='font-size:40px;line-height:1.4'>Only the second one is safe to hand to the people on call.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "How it works",
+      "offset": 130,
+      "html": "<h2 style='margin-bottom:40px'>Four gates between “merged” and “done”.</h2><svg width='860' height='560' viewBox='0 0 860 560'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#7C9BF2'/></marker></defs><g font-family='Plex Mono'><rect x='240' y='0' width='380' height='530' fill='none' stroke='#8A8A86' stroke-width='2' stroke-dasharray='8 8'/><rect x='0' y='210' width='180' height='110' fill='none' stroke='#8A8A86' stroke-width='2.5'/><text x='90' y='274' text-anchor='middle' font-size='26' fill='#EDEDEA'>MERGED</text><line x1='180' y1='265' x2='232' y2='265' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><rect x='265' y='10' width='330' height='100' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='430' y='54' text-anchor='middle' font-size='25' fill='#7C9BF2'>MONITORING</text><text x='430' y='88' text-anchor='middle' font-size='19' fill='#8A8A86'>an alert someone sees</text><rect x='265' y='145' width='330' height='100' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='430' y='189' text-anchor='middle' font-size='25' fill='#7C9BF2'>RUNBOOK</text><text x='430' y='223' text-anchor='middle' font-size='19' fill='#8A8A86'>what to do when it fires</text><rect x='265' y='280' width='330' height='100' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='430' y='324' text-anchor='middle' font-size='25' fill='#7C9BF2'>DOCS</text><text x='430' y='358' text-anchor='middle' font-size='19' fill='#8A8A86'>what changed, for whom</text><rect x='265' y='415' width='330' height='100' fill='none' stroke='#7C9BF2' stroke-width='3'/><text x='430' y='459' text-anchor='middle' font-size='25' fill='#7C9BF2'>ROLLBACK</text><text x='430' y='493' text-anchor='middle' font-size='19' fill='#8A8A86'>tried, not assumed</text><line x1='620' y1='265' x2='672' y2='265' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><rect x='680' y='210' width='180' height='110' fill='#2F5FE8'/><text x='770' y='274' text-anchor='middle' font-size='28' fill='#EDEDEA'>DONE</text></g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 130,
+      "html": "<div class='kicker'>Illustrative · one team’s definition of done</div><h2 style='margin-bottom:34px'>Four lines, added to every story.</h2><div class='mono' style='display:grid;grid-template-columns:60px 1fr;row-gap:26px;font-size:29px;line-height:1.45;color:#0E0E0E;border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;padding:30px 0'><span class='accent'>□</span><span>Dashboard + alert, routed<br>to the on-call channel</span><span class='accent'>□</span><span>Runbook: symptom → check<br>→ fix, linked from the alert</span><span class='accent'>□</span><span>Release note and<br>support doc updated</span><span class='accent'>□</span><span>Rollback or flag-off<br>tested in staging</span></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 140,
+      "html": "<h2>Make it stick:</h2><div style='display:grid;grid-template-columns:90px 1fr;row-gap:50px;margin-top:20px'><span class='mono accent' style='font-size:30px'>01</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Estimate it.</strong> The boring parts are part of the size, not extra.</p><span class='mono accent' style='font-size:30px'>02</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Ask in review.</strong> “Show me the alert and the rollback.”</p><span class='mono accent' style='font-size:30px'>03</span><p><strong style='font-family:Space Grotesk;color:#0E0E0E'>Don’t half-close.</strong> Not met? It isn’t done. Don’t report it as done.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Key takeaways",
+      "offset": 170,
+      "html": "<h2>Remember this</h2><p style='font-size:40px;line-height:1.4'>“It works” is not “it can be run”.</p><hr><p style='font-size:40px;line-height:1.4'>Write the boring parts into done: <span class='accent'>monitoring, runbook, docs, rollback.</span></p><hr><p style='font-size:40px;line-height:1.4'>Size them in. Check them in review.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 210,
+      "html": "<h2 style='font-size:78px'>Which of the four does your team skip most?</h2><p style='margin-top:30px'>Monitoring, runbook, docs or rollback — one word in the comments.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next retro.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}

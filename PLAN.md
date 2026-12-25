@@ -16,7 +16,7 @@ Headlines are working titles. The daily run sets Status to `Scheduled` (carousel
 | 2026-12-22 | Tue | Reel | Delivery Leadership | The three questions I ask before I give any date. | What do we know, what don't we know yet, what would change the date | Script sent |
 | 2026-12-23 | Wed | Carousel | AI in Delivery | Give the agent less context, not more. | Context as a budget: the files, the task and the done-check for each run | Scheduled |
 | 2026-12-24 | Thu | Reel | AI in Delivery | How I check AI-written work in two minutes. | Ask for evidence, not claims: the command it ran and its output | Script sent |
-| 2026-12-25 | Fri | Carousel | Delivery Leadership | Done includes the boring parts. | A definition of done with monitoring, runbook, docs and rollback | Planned |
+| 2026-12-25 | Fri | Carousel | Delivery Leadership | Done includes the boring parts. | A definition of done with monitoring, runbook, docs and rollback | Scheduled |
 | 2026-12-26 | Sat | Off | | | | |
 | 2026-12-27 | Sun | Off | | | | |
 | 2026-12-28 | Mon | Carousel | Delivery Leadership | Blameless doesn't mean causeless. | Postmortems that ask what made the mistake reasonable; actions on systems, not people | Planned |
