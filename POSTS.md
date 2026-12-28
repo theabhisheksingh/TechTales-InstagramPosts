@@ -39,6 +39,7 @@ Published posts only. Ready-made but unpublished posts live in `drafts/`.
 | 2026-12-21 | Delivery Leadership | Your estimate isn't a date. It's a probability. | [posts/2026/12/2026-12-21-estimates-are-probabilities](posts/2026/12/2026-12-21-estimates-are-probabilities) |
 | 2026-12-23 | AI in Delivery | Give the agent less context, not more. | [posts/2026/12/2026-12-23-context-budget](posts/2026/12/2026-12-23-context-budget) |
 | 2026-12-25 | Delivery Leadership | Done includes the boring parts. | [posts/2026/12/2026-12-25-done-includes-boring-parts](posts/2026/12/2026-12-25-done-includes-boring-parts) |
+| 2026-12-28 | Delivery Leadership | Blameless doesn't mean causeless. | [posts/2026/12/2026-12-28-blameless-not-causeless](posts/2026/12/2026-12-28-blameless-not-causeless) |
 
 ## Drafts
 

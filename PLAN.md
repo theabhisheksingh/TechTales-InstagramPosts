@@ -19,7 +19,7 @@ Headlines are working titles. The daily run sets Status to `Scheduled` (carousel
 | 2026-12-25 | Fri | Carousel | Delivery Leadership | Done includes the boring parts. | A definition of done with monitoring, runbook, docs and rollback | Scheduled |
 | 2026-12-26 | Sat | Off | | | | |
 | 2026-12-27 | Sun | Off | | | | |
-| 2026-12-28 | Mon | Carousel | Delivery Leadership | Blameless doesn't mean causeless. | Postmortems that ask what made the mistake reasonable; actions on systems, not people | Planned |
+| 2026-12-28 | Mon | Carousel | Delivery Leadership | Blameless doesn't mean causeless. | Postmortems that ask what made the mistake reasonable; actions on systems, not people | Scheduled |
 | 2026-12-29 | Tue | Reel | Delivery Leadership | The one line I add to every status report. | Trend and the decision needed, not just a colour | Planned |
 | 2026-12-30 | Wed | Carousel | AI in Delivery | Give the agent its own keys, not yours. | Least-privilege, task-scoped credentials for agents | Planned |
 | 2026-12-31 | Thu | Reel | Delivery Leadership | Write the review your engineer would recognise. | Year-end reviews built on specific outcomes, not adjectives | Planned |

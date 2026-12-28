@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-28",
+  "pillar": "Delivery Leadership",
+  "headline": "Blameless doesn't mean causeless.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Delivery · Postmortems",
+      "offset": 230,
+      "html": "<h1>Blameless<br>doesn’t mean<br><span class='accent'>causeless.</span></h1><p style='margin-top:64px;max-width:800px'>“Nobody is to blame” is where the postmortem starts. Not where it ends.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "The situation",
+      "offset": 200,
+      "html": "<div class='kicker'>Illustrative · a familiar postmortem</div><h2>Root cause:<br>“human error.”</h2><p style='font-size:44px;line-height:1.4'>Action item:<br>“Be more careful.”</p><hr><p style='font-size:42px;line-height:1.35;color:#0E0E0E'>Nobody was blamed. Nothing changed. It will happen again.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 200,
+      "html": "<h2>Change the question.</h2><div class='kicker' style='margin-top:40px'>Not</div><p style='font-size:50px;line-height:1.3'>Who made the mistake?</p><div class='kicker accent' style='margin-top:50px'>Ask</div><p style='font-size:50px;line-height:1.3;color:#0E0E0E'>What made the mistake <span class='accent'>reasonable</span> at the time?</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "How it works",
+      "offset": 150,
+      "html": "<h2 style='margin-bottom:44px'>Dig past the person.</h2><svg width='860' height='600' viewBox='0 0 860 600'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#7C9BF2'/></marker></defs><g font-family='Plex Mono'><rect x='0' y='0' width='860' height='110' fill='none' stroke='#8A8A86' stroke-width='2.5'/><text x='30' y='46' font-size='20' fill='#8A8A86'>WHAT HAPPENED</text><text x='30' y='84' font-size='27' fill='#EDEDEA'>Ran the cleanup on production</text><line x1='430' y1='110' x2='430' y2='158' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><text x='452' y='142' font-size='20' fill='#7C9BF2'>why did it make sense?</text><rect x='0' y='166' width='860' height='250' fill='none' stroke='#8A8A86' stroke-width='2' stroke-dasharray='8 8'/><text x='30' y='212' font-size='20' fill='#8A8A86'>CONDITIONS</text><text x='30' y='262' font-size='26' fill='#EDEDEA'>· Both terminals looked the same</text><text x='30' y='316' font-size='26' fill='#EDEDEA'>· The script never asked to confirm</text><text x='30' y='370' font-size='26' fill='#EDEDEA'>· The runbook step was out of date</text><line x1='430' y1='416' x2='430' y2='464' stroke='#7C9BF2' stroke-width='2.5' marker-end='url(#a)'/><rect x='0' y='472' width='860' height='110' fill='#2F5FE8'/><text x='30' y='518' font-size='20' fill='#EDEDEA'>ACTIONS ON THE SYSTEM</text><text x='30' y='556' font-size='26' fill='#EDEDEA'>Prod banner · confirm step · fixed runbook</text></g></svg>",
+      "footnote": "Illustrative"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 170,
+      "html": "<div class='kicker'>Illustrative · rewriting action items</div><h2 style='margin-bottom:40px'>People → systems.</h2><div class='mono' style='display:grid;grid-template-columns:1fr 1fr;column-gap:40px;row-gap:34px;font-size:29px;line-height:1.4;border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;padding:34px 0'><span style='color:#6B6B6B'>Be more careful</span><span style='color:#0E0E0E'><span class='accent'>→</span> Confirm before<br>prod deletes</span><span style='color:#6B6B6B'>Double-check<br>the config</span><span style='color:#0E0E0E'><span class='accent'>→</span> Validate config<br>in the pipeline</span><span style='color:#6B6B6B'>Retrain the<br>engineer</span><span style='color:#0E0E0E'><span class='accent'>→</span> Fix the runbook,<br>link it from the alert</span></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "In the room",
+      "offset": 170,
+      "html": "<h2>Three questions to ask.</h2><div style='display:grid;grid-template-columns:90px 1fr;row-gap:50px;margin-top:30px'><span class='mono accent' style='font-size:30px'>01</span><p style='font-size:42px;line-height:1.35;color:#0E0E0E'>What did you see, and what did you expect?</p><span class='mono accent' style='font-size:30px'>02</span><p style='font-size:42px;line-height:1.35;color:#0E0E0E'>Who else could have made the same call?</p><span class='mono accent' style='font-size:30px'>03</span><p style='font-size:42px;line-height:1.35;color:#0E0E0E'>Does any action item ask a person to try harder?</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Key takeaways",
+      "offset": 200,
+      "html": "<h2>Remember this</h2><p style='font-size:42px;line-height:1.4'>“Human error” is a starting point, not a cause.</p><hr><p style='font-size:42px;line-height:1.4'>Ask why the action made sense <span class='accent'>at the time.</span></p><hr><p style='font-size:42px;line-height:1.4'>You can’t fix people. You can fix systems.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 220,
+      "html": "<h2 style='font-size:78px'>What’s the most common action item in your postmortems?</h2><p style='margin-top:30px'>Be honest. A few words is enough.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next incident review.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
