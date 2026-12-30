@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "pillar": "AI in Delivery",
+  "headline": "Give the agent its own keys, not yours.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "AI in Delivery · Access",
+      "offset": 220,
+      "html": "<h1>Give the agent<br>its own keys.</h1><h1 class='accent' style='margin-top:24px'>Not yours.</h1><p style='margin-top:64px;max-width:820px'>The agent needs repo access, so you paste your personal token. It works. That’s the problem.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "The situation",
+      "offset": 170,
+      "html": "<div class='kicker'>Illustrative · a familiar shortcut</div><h2>The task: fix one failing test.</h2><p style='font-size:38px;margin-bottom:26px'>The token you pasted can also:</p><div class='mono' style='font-size:32px;line-height:1.75;color:#0E0E0E;border-left:4px solid #2F5FE8;padding-left:30px'>push to main<br>read every repo in the org<br>change settings<br>work until you revoke it</div><hr><p style='font-size:42px;line-height:1.35;color:#0E0E0E'>The task was small. The access wasn’t.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 190,
+      "html": "<div class='kicker'>Blast radius</div><h2>An agent can do whatever its key allows.</h2><p style='font-size:40px;line-height:1.4'>Not what you asked. What the key permits.</p><hr><p style='font-size:38px;line-height:1.4'>OWASP calls this <strong style='font-family:Space Grotesk;color:#0E0E0E'>excessive agency</strong>: too much functionality, too many permissions, too much autonomy.</p>",
+      "footnote": "OWASP Top 10 for LLM Apps 2025 · LLM06"
+    },
+    {
+      "theme": "dark",
+      "tag": "How it works",
+      "offset": 140,
+      "html": "<h2 style='margin-bottom:44px'>Scope every key on four edges.</h2><svg width='850' height='640' viewBox='0 0 850 640'><g font-family='Plex Mono'><rect x='0' y='0' width='8' height='130' fill='#7C9BF2'/><rect x='0' y='0' width='850' height='130' fill='none' stroke='#8A8A86' stroke-width='2'/><text x='40' y='54' font-size='30' fill='#7C9BF2'>WHO</text><text x='40' y='98' font-size='26' fill='#EDEDEA'>Its own identity. Not your login.</text><rect x='0' y='170' width='8' height='130' fill='#7C9BF2'/><rect x='0' y='170' width='850' height='130' fill='none' stroke='#8A8A86' stroke-width='2'/><text x='40' y='224' font-size='30' fill='#7C9BF2'>WHAT</text><text x='40' y='268' font-size='26' fill='#EDEDEA'>Only the actions this task needs.</text><rect x='0' y='340' width='8' height='130' fill='#7C9BF2'/><rect x='0' y='340' width='850' height='130' fill='none' stroke='#8A8A86' stroke-width='2'/><text x='40' y='394' font-size='30' fill='#7C9BF2'>WHERE</text><text x='40' y='438' font-size='26' fill='#EDEDEA'>One repo. One environment.</text><rect x='0' y='510' width='850' height='130' fill='#2F5FE8'/><text x='40' y='564' font-size='30' fill='#EDEDEA'>HOW LONG</text><text x='40' y='608' font-size='26' fill='#EDEDEA'>Expires when the task ends.</text></g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 150,
+      "html": "<div class='kicker'>Illustrative · same task, two keys</div><h2 style='margin-bottom:40px'>Yours vs. the agent’s.</h2><div class='mono' style='display:grid;grid-template-columns:190px 1fr 1fr;column-gap:24px;row-gap:30px;font-size:28px;line-height:1.35;border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;padding:32px 0'><span></span><span style='color:#6B6B6B'>YOUR TOKEN</span><span class='accent'>AGENT TOKEN</span><span style='color:#6B6B6B'>Who</span><span style='color:#6B6B6B'>you</span><span style='color:#0E0E0E'>test-fix-bot</span><span style='color:#6B6B6B'>What</span><span style='color:#6B6B6B'>admin</span><span style='color:#0E0E0E'>code + PRs</span><span style='color:#6B6B6B'>Where</span><span style='color:#6B6B6B'>every repo</span><span style='color:#0E0E0E'>one repo</span><span style='color:#6B6B6B'>How long</span><span style='color:#6B6B6B'>until revoked</span><span style='color:#0E0E0E'>1 hour</span></div><p style='margin-top:36px;font-size:32px;color:#6B6B6B'>GitHub App installation tokens work this way: chosen repos, chosen permissions, gone in an hour.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 170,
+      "html": "<h2>Before the run, check:</h2><div style='display:grid;grid-template-columns:80px 1fr;row-gap:50px;margin-top:24px;align-items:start'><span style='width:44px;height:44px;border:3px solid #2F5FE8;margin-top:6px'></span><p style='font-size:40px;line-height:1.35;color:#0E0E0E'>If this key leaked tonight, could I live with it?</p><span style='width:44px;height:44px;border:3px solid #2F5FE8;margin-top:6px'></span><p style='font-size:40px;line-height:1.35;color:#0E0E0E'>Do the logs show the agent’s name, not mine?</p><span style='width:44px;height:44px;border:3px solid #2F5FE8;margin-top:6px'></span><p style='font-size:40px;line-height:1.35;color:#0E0E0E'>Can I revoke it without breaking my own access?</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Key takeaways",
+      "offset": 200,
+      "html": "<h2>Remember this</h2><p style='font-size:42px;line-height:1.4'>The agent’s reach is its credential’s reach.</p><hr><p style='font-size:42px;line-height:1.4'>Scope it: <span class='accent'>who, what, where, how long.</span></p><hr><p style='font-size:42px;line-height:1.4'>Your personal token is for you. Nothing else.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 210,
+      "html": "<h2 style='font-size:76px'>Your agent runs on which key: yours, a shared one, or its own?</h2><p style='margin-top:30px'>One word is enough.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this before your next agent setup.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}
