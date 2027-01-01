@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "pillar": "Delivery Leadership",
+  "headline": "Plan the year with the capacity you actually have.",
+  "slides": [
+    {
+      "theme": "dark",
+      "tag": "Delivery · Planning",
+      "offset": 230,
+      "html": "<h1>Plan the year<br>with the capacity<br><span class='accent'>you actually have.</span></h1><p style='margin-top:64px;max-width:800px'>Five engineers. Fifty-two weeks. The roadmap assumes every day of it.</p>",
+      "footnote": "swipe →"
+    },
+    {
+      "theme": "light",
+      "tag": "The situation",
+      "offset": 190,
+      "html": "<div class='kicker'>Illustrative · January planning</div><h2>5 engineers × 260 weekdays = 1,300 days.</h2><p style='font-size:40px;line-height:1.4'>The roadmap fills all 1,300.</p><hr><p style='font-size:40px;line-height:1.4'>By March, it’s behind.<br>Nothing went wrong.</p><p style='font-size:40px;line-height:1.4;margin-top:30px;color:#0E0E0E'>The plan counted days <span class='accent'>nobody had.</span></p>"
+    },
+    {
+      "theme": "light",
+      "tag": "The concept",
+      "offset": 190,
+      "html": "<div class='kicker'>Gross vs. net</div><h2>Net capacity is what’s left after the work you already know about.</h2><p style='font-size:40px;line-height:1.4'>Holidays. Leave. Support. On-call. Interrupts.</p><hr><p style='font-size:38px;line-height:1.4'>None of it is a surprise. It happens every year. So subtract it <em>before</em> you commit.</p>"
+    },
+    {
+      "theme": "dark",
+      "tag": "How it works",
+      "offset": 110,
+      "html": "<div class='kicker'>Illustrative · one engineer, one year</div><h2 style='margin-bottom:40px'>Subtract first.</h2><svg width='850' height='620' viewBox='0 0 850 620'><g font-family='Plex Mono'><text x='0' y='26' font-size='24' fill='#EDEDEA'>Weekdays in a year</text><text x='850' y='26' font-size='24' fill='#8A8A86' text-anchor='end'>260</text><rect x='0' y='40' width='832' height='28' fill='#8A8A86'/><text x='0' y='114' font-size='24' fill='#EDEDEA'>Public holidays</text><text x='850' y='114' font-size='24' fill='#8A8A86' text-anchor='end'>−10</text><rect x='800' y='128' width='32' height='28' fill='#8A8A86'/><line x1='800' y1='128' x2='800' y2='156' stroke='#8A8A86' stroke-width='2'/><text x='0' y='202' font-size='24' fill='#EDEDEA'>Leave</text><text x='850' y='202' font-size='24' fill='#8A8A86' text-anchor='end'>−20</text><rect x='736' y='216' width='64' height='28' fill='#8A8A86'/><line x1='736' y1='216' x2='736' y2='244' stroke='#8A8A86' stroke-width='2'/><text x='0' y='290' font-size='24' fill='#EDEDEA'>Training &amp; admin</text><text x='850' y='290' font-size='24' fill='#8A8A86' text-anchor='end'>−10</text><rect x='704' y='304' width='32' height='28' fill='#8A8A86'/><line x1='704' y1='304' x2='704' y2='332' stroke='#8A8A86' stroke-width='2'/><text x='0' y='378' font-size='24' fill='#EDEDEA'>Support &amp; on-call</text><text x='850' y='378' font-size='24' fill='#8A8A86' text-anchor='end'>−44</text><rect x='563' y='392' width='141' height='28' fill='#8A8A86'/><line x1='563' y1='392' x2='563' y2='420' stroke='#8A8A86' stroke-width='2'/><text x='0' y='466' font-size='24' fill='#EDEDEA'>Interrupts &amp; meetings</text><text x='850' y='466' font-size='24' fill='#8A8A86' text-anchor='end'>−33</text><rect x='458' y='480' width='106' height='28' fill='#8A8A86'/><line x1='458' y1='480' x2='458' y2='508' stroke='#8A8A86' stroke-width='2'/><line x1='0' y1='530' x2='850' y2='530' stroke='#8A8A86' stroke-width='1.5'/><text x='0' y='574' font-size='26' fill='#7C9BF2'>Left for the roadmap</text><text x='850' y='574' font-size='26' fill='#7C9BF2' text-anchor='end'>143</text><rect x='0' y='588' width='458' height='28' fill='#2F5FE8'/></g></svg>"
+    },
+    {
+      "theme": "light",
+      "tag": "Example",
+      "offset": 170,
+      "html": "<div class='kicker'>Illustrative · same team of five</div><h2 style='margin-bottom:40px'>Two plans.</h2><div class='mono' style='font-size:32px;line-height:1.7;border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;padding:28px 0'><div style='display:flex;justify-content:space-between;color:#6B6B6B'><span>On paper</span><span>1,300 days</span></div><div style='display:flex;justify-content:space-between;color:#2F5FE8'><span>Net capacity</span><span>715 days</span></div></div><p style='margin-top:40px;font-size:40px;line-height:1.4;color:#0E0E0E'>Commit to 715.</p><p style='font-size:40px;line-height:1.4'>The other 585 days still get worked. Just not on the roadmap.</p>"
+    },
+    {
+      "theme": "light",
+      "tag": "Practical application",
+      "offset": 150,
+      "html": "<h2>Where your numbers come from</h2><div style='display:grid;grid-template-columns:90px 1fr;row-gap:44px;margin-top:16px'><span class='mono accent' style='font-size:30px'>01</span><p style='font-size:38px;line-height:1.35'><strong style='font-family:Space Grotesk'>Holidays, leave:</strong> the team calendar.</p><span class='mono accent' style='font-size:30px'>02</span><p style='font-size:38px;line-height:1.35'><strong style='font-family:Space Grotesk'>Support, on-call:</strong> last quarter’s tickets and rota.</p><span class='mono accent' style='font-size:30px'>03</span><p style='font-size:38px;line-height:1.35'><strong style='font-family:Space Grotesk'>Interrupts:</strong> track two sprints honestly.</p><span class='mono accent' style='font-size:30px'>04</span><p style='font-size:38px;line-height:1.35'><strong style='font-family:Space Grotesk'>Re-check every quarter.</strong> People join, leave, rotate.</p></div>"
+    },
+    {
+      "theme": "light",
+      "tag": "Key takeaways",
+      "offset": 200,
+      "html": "<h2>Remember this</h2><p style='font-size:42px;line-height:1.4'>Headcount × weekdays is not capacity.</p><hr><p style='font-size:42px;line-height:1.4'>Known work is still work. <span class='accent'>Subtract it first.</span></p><hr><p style='font-size:42px;line-height:1.4'>Some teams budget it openly: Google SRE aims to keep ops work below 50% of each engineer’s time.</p>",
+      "footnote": "Google SRE Book · Ch. 5"
+    },
+    {
+      "theme": "dark",
+      "tag": "Your turn",
+      "offset": 210,
+      "html": "<h2 style='font-size:76px'>What eats the most of your team’s capacity?</h2><p style='margin-top:30px'>Support, meetings, on-call, or something else. One word is enough.</p><hr><p class='mono' style='font-size:28px;line-height:1.8'><span class='accent'>Save</span> this for your next planning session.<br><span class='accent'>Follow</span> @techtaleswithabhi for delivery, architecture &amp; AI — without the hype.</p>",
+      "footnote": "techtaleswithabhi.com"
+    }
+  ]
+}

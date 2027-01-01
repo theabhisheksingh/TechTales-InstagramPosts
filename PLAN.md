@@ -23,7 +23,7 @@ Headlines are working titles. The daily run sets Status to `Scheduled` (carousel
 | 2026-12-29 | Tue | Reel | Delivery Leadership | The one line I add to every status report. | Trend and the decision needed, not just a colour | Script sent |
 | 2026-12-30 | Wed | Carousel | AI in Delivery | Give the agent its own keys, not yours. | Least-privilege, task-scoped credentials for agents | Scheduled |
 | 2026-12-31 | Thu | Reel | Delivery Leadership | Write the review your engineer would recognise. | Year-end reviews built on specific outcomes, not adjectives | Script sent |
-| 2027-01-01 | Fri | Carousel | Delivery Leadership | Plan the year with the capacity you actually have. | Subtract support, on-call, holidays and interrupts before committing | Planned |
+| 2027-01-01 | Fri | Carousel | Delivery Leadership | Plan the year with the capacity you actually have. | Subtract support, on-call, holidays and interrupts before committing | Scheduled |
 | 2027-01-02 | Sat | Off | | | | |
 | 2027-01-03 | Sun | Off | | | | |
 | 2027-01-04 | Mon | Carousel | Delivery Leadership | One decision, one accountable name. | A RACI that fits on one page | Planned |
